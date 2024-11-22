@@ -4,8 +4,8 @@
 
 ### Javadocs for 2.x:
 
-* [[4.0 | http://FasterXML.github.com/stax2-api/javadoc/4.0.0/]]
-* [[3.1 | http://FasterXML.github.com/stax2-api/javadoc/3.1.4/]]
+* [4.0](http://FasterXML.github.com/stax2-api/javadoc/4.0.0/)
+* [3.1](http://FasterXML.github.com/stax2-api/javadoc/3.1.4/)
 
 ## Artifacts
 
