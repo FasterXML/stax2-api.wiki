@@ -2,7 +2,7 @@
 
 ## Documentation
 
-### Javadocs for 2.x:
+### Javadocs:
 
 * [4.2](https://javadoc.io/doc/org.codehaus.woodstox/stax2-api/4.2/index.html)
 * [4.1](https://javadoc.io/doc/org.codehaus.woodstox/stax2-api/4.1/index.html)
