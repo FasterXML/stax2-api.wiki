@@ -4,8 +4,10 @@
 
 ### Javadocs for 2.x:
 
-* [4.0](http://FasterXML.github.com/stax2-api/javadoc/4.0.0/)
-* [3.1](http://FasterXML.github.com/stax2-api/javadoc/3.1.4/)
+* [4.2](https://javadoc.io/doc/org.codehaus.woodstox/stax2-api/4.2/index.html)
+* [4.1](https://javadoc.io/doc/org.codehaus.woodstox/stax2-api/4.1/index.html)
+* [4.0](https://javadoc.io/doc/org.codehaus.woodstox/stax2-api/4.0.0/index.html)
+* [3.1](https://javadoc.io/doc/org.codehaus.woodstox/stax2-api/3.1.4/index.html)
 
 ## Artifacts
 
