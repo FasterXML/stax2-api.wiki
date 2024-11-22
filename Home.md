@@ -19,4 +19,4 @@ New releases are done using [[Sonatype Maven repository | http://oss.sonatype.or
 Here are quick links to the central Maven repository for manual downloading:
 
 * 4.0: [[4.0.0 | http://repo1.maven.org/maven2/org/codehaus/woodstox/stax2-api/4.0.0/stax2-api-4.0.0.jar]] (25-Feb-2015)
-* 4.1: [[3.1.4 | http://repo1.maven.org/maven2/org/codehaus/woodstox/stax2-api/4.0.0/stax2-api-4.0.0.jar]] (28-Feb-2014)
+* 3.1: [[3.1.4 | http://repo1.maven.org/maven2/org/codehaus/woodstox/stax2-api/4.0.0/stax2-api-4.0.0.jar]] (28-Feb-2014)
